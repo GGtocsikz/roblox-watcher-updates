@@ -1,6 +1,6 @@
 {
-  "version": "V5.3",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.3/RobloxWatcher.zip",
-  "sha256": "9c65abcbf6c54c2921b95a4c2023e65cfbd9917f3dab9a706b06cbadd27f2631",
-  "notes": "V5.3: исправлена структура архива (start_gui снова запускается)."
+  "version": "V6.3",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V6.3/RobloxWatcher.zip",
+  "sha256": "fdad7d0b9b5932688d1f88aa2d6c4da4fb2b847315cbed9bd5f5251fc6fb69b1",
+  "notes": "V6.3: чистая 1-строчная шапка серверов (+), светящиеся цифры без квадратов."
 }
