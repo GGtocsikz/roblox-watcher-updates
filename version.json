@@ -1,0 +1,6 @@
+{
+  "version": "V5.0",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.0-on-publish/RobloxWatcher.zip",
+  "sha256": "892f88b666990dced969895898e045658d3e158225d8868ed8e92b82d3d81d8f",
+  "notes": "V5.0: история журнала, фоллбэк-реконнект, автозакрытие окон с ошибками и OTA."
+}
