@@ -1,6 +1,6 @@
 {
-  "version": "V5.1",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.1/RobloxWatcher.zip",
-  "sha256": "ec1c55b7a2ab6d7015c1e653d754a662578eed4b15a0d38275131397e504c5ae",
-  "notes": "V5.1: привязка к версии Roblox и рабочий Ctrl+V / ПКМ во всех полях."
+  "version": "V5.2",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.2/RobloxWatcher.zip",
+  "sha256": "f75be35d242b1cdcd018eca31a960fc597a728fac624e7e392ad570770ae52ff",
+  "notes": "V5.2: автоустановка и запуск Roblox version-52ce6b53b208434f + рабочий Ctrl+V / ПКМ."
 }
