@@ -1,6 +1,6 @@
 {
-  "version": "V5.2",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.2/RobloxWatcher.zip",
-  "sha256": "f75be35d242b1cdcd018eca31a960fc597a728fac624e7e392ad570770ae52ff",
-  "notes": "V5.2: автоустановка и запуск Roblox version-52ce6b53b208434f + рабочий Ctrl+V / ПКМ."
+  "version": "V5.3",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V5.3/RobloxWatcher.zip",
+  "sha256": "9c65abcbf6c54c2921b95a4c2023e65cfbd9917f3dab9a706b06cbadd27f2631",
+  "notes": "V5.3: исправлена структура архива (start_gui снова запускается)."
 }
