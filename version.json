@@ -1,6 +1,6 @@
 {
-  "version": "V6.7",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V6.7/RobloxWatcher.zip",
-  "sha256": "feed7ba99b109b23560d9c98cf6e340b1092263d02e907e49c1668f4fa395309",
-  "notes": "V6.7: парсинг Pine Tree/Pepper (с опечатками) и уровня улья, цветные индикаторы вместо цифр, убрана проверка серверов, актуальная версия Roblox version-dad5a61e875c45b3 (фикс Error 280), фикс 429 retry."
+  "version": "V7.0",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V7.0/RobloxWatcher.zip",
+  "sha256": "aae870af034209cc6cfaa6b2cfc3d370cdcdd37e512528ad54941daa96c53f05",
+  "notes": "V7.0 (RoALT Edition): стиль RoALT (Лайм #b4f000, Обсидиан, Сакура, Виолет), вкладка Оптимизация (Max alts / Сбалансированный / По умолчанию, оценка ёмкости ПК, FPS/FastFlags, автоочистка ОЗУ, адаптивный приоритет, переименование окон), панель ресурсов и оконные инструменты (Плитка, Мини 320×240, ОЗУ, Стоп всех) при полном сохранении серверов из Discord."
 }
