@@ -1,6 +1,6 @@
 {
-  "version": "V6.3",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V6.3/RobloxWatcher.zip",
-  "sha256": "fdad7d0b9b5932688d1f88aa2d6c4da4fb2b847315cbed9bd5f5251fc6fb69b1",
-  "notes": "V6.3: чистая 1-строчная шапка серверов (+), светящиеся цифры без квадратов."
+  "version": "V6.7",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V6.7/RobloxWatcher.zip",
+  "sha256": "feed7ba99b109b23560d9c98cf6e340b1092263d02e907e49c1668f4fa395309",
+  "notes": "V6.7: парсинг Pine Tree/Pepper (с опечатками) и уровня улья, цветные индикаторы вместо цифр, убрана проверка серверов, актуальная версия Roblox version-dad5a61e875c45b3 (фикс Error 280), фикс 429 retry."
 }
