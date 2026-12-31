@@ -1,6 +1,6 @@
 {
-  "version": "V8.0",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.0/RobloxWatcher.zip",
-  "sha256": "2447823a83359b51e1abf7c909f997e2f8a4e5269d82379df6d0a698a994dbdd",
-  "notes": "V8.0: полный перенос на Tauri 2 + Rust + React в стиле RoALT, живые мини-окна наблюдения с настройкой FPS на карточке, вертикальная боковая панель, 120+ FPS GPU-рендеринг, белая тема по умолчанию, кнопка Включить перезаход, чёткий текст и оптимизация ПК; сохранены серверы из Discord (Pine Tree/Pepper с опечатками)."
+  "version": "V8.1",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.1/RobloxWatcher.zip",
+  "sha256": "55043472702355ac5ef62947e98bb334f10111ecc099a065fa00431e21b9882e",
+  "notes": "V8.1: исправлено зависание WebView2 при смене темы (убран startViewTransition на :root и проблемные флаги --disable-frame-rate-limit/--enable-zero-copy); исправлен перезапуск после OTA-обновления и добавлена автопередача из старого Python GUI в нативный roblox_watcher.exe."
 }
