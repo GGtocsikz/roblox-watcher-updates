@@ -1,6 +1,6 @@
 {
-  "version": "V8.2",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.2/RobloxWatcher.zip",
-  "sha256": "8fe36798865be8f815eb4f5939c7bb4222b9831054a8d66a85b8e7d6f09ac71b",
-  "notes": "V8.2: перед каждым перезаходом (после дисконнекта, планового рестарта, ручного запуска и Зайти всеми) программа теперь автоматически закрывает старое окно только этого аккаунта (защита от Error Code 273 и лишней ОЗУ), не трогая остальные аккаунты."
+  "version": "V8.3",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.3/RobloxWatcher.zip",
+  "sha256": "96885d9308c57d677ebdba7c33d88e0db8db2297ddfa10c1e6131f0b19773f2d",
+  "notes": "V8.3: усилена защита от дублирующихся окон Roblox в статусе Launching — sync_tracked_pids сразу привязывает подтверждённый по логу PID, а повторный запуск видит и закрывает ещё не привязанное in-flight окно перед стартом нового."
 }
