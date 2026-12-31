@@ -1,6 +1,6 @@
 {
-  "version": "V8.1",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.1/RobloxWatcher.zip",
-  "sha256": "55043472702355ac5ef62947e98bb334f10111ecc099a065fa00431e21b9882e",
-  "notes": "V8.1: исправлено зависание WebView2 при смене темы (убран startViewTransition на :root и проблемные флаги --disable-frame-rate-limit/--enable-zero-copy); исправлен перезапуск после OTA-обновления и добавлена автопередача из старого Python GUI в нативный roblox_watcher.exe."
+  "version": "V8.2",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.2/RobloxWatcher.zip",
+  "sha256": "8fe36798865be8f815eb4f5939c7bb4222b9831054a8d66a85b8e7d6f09ac71b",
+  "notes": "V8.2: перед каждым перезаходом (после дисконнекта, планового рестарта, ручного запуска и Зайти всеми) программа теперь автоматически закрывает старое окно только этого аккаунта (защита от Error Code 273 и лишней ОЗУ), не трогая остальные аккаунты."
 }
