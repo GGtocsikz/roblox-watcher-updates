@@ -1,6 +1,6 @@
 {
-  "version": "V8.5",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.5/RobloxWatcher.zip",
-  "sha256": "97b1ebacd59f5d5bb8e20ecc4b7b911bf76dbba409f04622e78689f3a3bad68f",
-  "notes": "V8.5: плавное GPU-перетаскивание на Свободном холсте (120 FPS без лагов); новый раздел Серверы в стиле RoALT (Публичные серверы с Job ID, пингом, FPS, полосой игроков и фильтром + вкладка Приватные с диагностикой wpndatabase.db, декодированием UTF-16LE, toastGroup и кнопкой Проверить сейчас); автообновление Roblox (только при закрытых клиентах и без перезаписи Bloxstrap)."
+  "version": "V8.6",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.6/RobloxWatcher.zip",
+  "sha256": "87c27d168ee21bd2403310482b4200df03a9ce8ef27cbe2de7fa4d7a850d4821",
+  "notes": "V8.6: автоочистка скрытых процессов Roblox TrayMode (--launch-to-tray без окна), которые вызывали мгновенные краши NoReload Detector / wil::ResultException при запуске новых клиентов; плюс новая минималистичная чёрно-белая иконка и логотип."
 }
