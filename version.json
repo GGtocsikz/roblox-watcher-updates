@@ -1,6 +1,6 @@
 {
-  "version": "V8.3",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.3/RobloxWatcher.zip",
-  "sha256": "96885d9308c57d677ebdba7c33d88e0db8db2297ddfa10c1e6131f0b19773f2d",
-  "notes": "V8.3: усилена защита от дублирующихся окон Roblox в статусе Launching — sync_tracked_pids сразу привязывает подтверждённый по логу PID, а повторный запуск видит и закрывает ещё не привязанное in-flight окно перед стартом нового."
+  "version": "V8.4",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.4/RobloxWatcher.zip",
+  "sha256": "5a08eb166b5fd9e67ef225dd1036bff274bb3fcd4f92a81a3bd051342f6a6759",
+  "notes": "V8.4: критический фикс шторма из 100 окон Roblox! Исправлены ложные exit на безоконных/загружающихся процессах (tracker, sync_tracked_pids, tick_with_alive), добавлен жёсткий лимит процессов, предохранитель от цикла перезапусков (5 запусков за 5 мин -> пауза 5 мин) и полная пауза автозапуска exit при выключенном Auto-Rejoin."
 }
