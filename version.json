@@ -1,6 +1,6 @@
 {
-  "version": "V8.4",
-  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.4/RobloxWatcher.zip",
-  "sha256": "5a08eb166b5fd9e67ef225dd1036bff274bb3fcd4f92a81a3bd051342f6a6759",
-  "notes": "V8.4: критический фикс шторма из 100 окон Roblox! Исправлены ложные exit на безоконных/загружающихся процессах (tracker, sync_tracked_pids, tick_with_alive), добавлен жёсткий лимит процессов, предохранитель от цикла перезапусков (5 запусков за 5 мин -> пауза 5 мин) и полная пауза автозапуска exit при выключенном Auto-Rejoin."
+  "version": "V8.5",
+  "download_url": "https://github.com/GGtocsikz/roblox-watcher-updates/releases/download/V8.5/RobloxWatcher.zip",
+  "sha256": "97b1ebacd59f5d5bb8e20ecc4b7b911bf76dbba409f04622e78689f3a3bad68f",
+  "notes": "V8.5: плавное GPU-перетаскивание на Свободном холсте (120 FPS без лагов); новый раздел Серверы в стиле RoALT (Публичные серверы с Job ID, пингом, FPS, полосой игроков и фильтром + вкладка Приватные с диагностикой wpndatabase.db, декодированием UTF-16LE, toastGroup и кнопкой Проверить сейчас); автообновление Roblox (только при закрытых клиентах и без перезаписи Bloxstrap)."
 }
